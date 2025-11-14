@@ -1,0 +1,17 @@
+﻿,sale row_index,Ticket number,PNR,Original Document Number,FOP 1 Amount,FOP 1 currency,Date of issue,Date of Payment received,reconciliation_status,reason,matched_pg_references,matched_pg_amount_total_for_this_PNR,match_key_type,settlement_lag_days
+0,0,9999911111,XYZ123,,1000,INR,2025-08-28T00:00:00.000,2025-09-01T00:00:00.000,Matched ✅,Exact gross amount match; settlement_lag=4d;This PNR corresponding to Payment Gateway index 0 ,ABCD123,1000,bridged_pnr_pgref,4
+1,1,9999911112,XYZ123,,1000,INR,2025-08-28T00:00:00.000,2025-09-02T00:00:00.000,Unmatched ❌,Amount did not match;This PNR corresponding to Payment Gateway index 1 ,ABCD123,800,bridged_pnr_pgref,
+2,2,9999911113,PQR345,,2400,INR,2025-08-28T00:00:00.000,2025-09-05T00:00:00.000,Chargeback,Chargeback detected;This PNR corresponding to Payment Gateway index 2 ,"XYZ456,XYZ456",2400,bridged_pnr_pgref,
+3,3,9999911114,ABC446,,4800,INR,2025-08-28T00:00:00.000,,Unmatched ❌,No candidate rows available,,,,
+4,4,9999911115,FKH223,,3000,INR,2025-08-28T00:00:00.000,2025-09-04T00:00:00.000,Matched ✅,Exact gross amount match; settlement_lag=7d;This PNR corresponding to Payment Gateway index 3 ,PQR123,3000,bridged_pnr_pgref,7
+5,5,9999911116,SSB345,,2300,INR,2025-09-02T00:00:00.000,2025-09-05T00:00:00.000,Matched ✅,Exact gross amount match; settlement_lag=3d;This PNR corresponding to Payment Gateway index 7 ,KKP345,2300,bridged_pnr_pgref,3
+6,6,9999911123,KAR123,,500,INR,2025-09-02T00:00:00.000,2025-09-05T00:00:00.000,Matched ✅,Exact gross amount match; settlement_lag=3d;This PNR corresponding to Payment Gateway index 8 ,MNOP12,500,bridged_pnr_pgref,3
+7,7,9999911124,KAR123,,600,INR,2025-09-02T00:00:00.000,2025-09-05T00:00:00.000,Matched ✅,Exact gross amount match; settlement_lag=3d;This PNR corresponding to Payment Gateway index 9 ,MNOP12,600,bridged_pnr_pgref,3
+8,8,9999911125,KAR123,,500,INR,2025-09-02T00:00:00.000,2025-09-05T00:00:00.000,Matched ✅,Exact gross amount match; settlement_lag=3d;This PNR corresponding to Payment Gateway index 10 ,MNOP12,500,bridged_pnr_pgref,3
+9,9,9999911126,KAR123,,600,INR,2025-09-02T00:00:00.000,2025-09-05T00:00:00.000,Matched ✅,Exact gross amount match; settlement_lag=3d;This PNR corresponding to Payment Gateway index 11 ,MNOP12,600,bridged_pnr_pgref,3
+10,10,9999911124,TIW456,,480,INR,2025-09-10T00:00:00.000,,Unmatched ❌,No candidate rows available,,,,
+11,11,9999911125,VIJ345,,380,INR,2025-09-11T00:00:00.000,,Unmatched ❌,No candidate rows available,,,,
+12,12,9999911132,CHA123,,500,INR,2025-09-02T00:00:00.000,2025-09-05T00:00:00.000,Unmatched ❌,Amount did not match;This PNR corresponding to Payment Gateway index 14 ,POP123,1000,bridged_pnr_pgref,
+13,13,9999911133,CHA123,,500,INR,2025-09-02T00:00:00.000,,Unmatched ❌,No candidate rows available;No corresponding Payment Gateway index found,,,,
+14,14,9999911135,ANU123,,500,INR,2025-09-02T00:00:00.000,2025-09-05T00:00:00.000,Unmatched ❌,Amount did not match;This PNR corresponding to Payment Gateway index 15 ,SUK123,1000,bridged_pnr_pgref,
+15,15,9999911136,ANU123,,500,INR,2025-09-02T00:00:00.000,,Unmatched ❌,No candidate rows available;No corresponding Payment Gateway index found,,,,

@@ -1,0 +1,13 @@
+﻿,source_type,pv_row_id,sale row_index,Ticket number,PNR,Payment Gateway reference,Payment Gateway,Date of Payment received,Sale Amount,Currency,CB Indicator,reconciliation_status,reason
+0,SALE,,,9999911112,XYZ123,,,2025-08-28T00:00:00.000,1000,INR,,Unmatched ❌,Amount did not match;This PNR corresponding to Payment Gateway index 1 
+1,SALE,,,9999911114,ABC446,,,2025-08-28T00:00:00.000,4800,INR,,Unmatched ❌,No candidate rows available
+2,SALE,,,9999911124,TIW456,,,2025-09-10T00:00:00.000,480,INR,,Unmatched ❌,No candidate rows available
+3,SALE,,,9999911125,VIJ345,,,2025-09-11T00:00:00.000,380,INR,,Unmatched ❌,No candidate rows available
+4,SALE,,,9999911132,CHA123,,,2025-09-02T00:00:00.000,500,INR,,Unmatched ❌,Amount did not match;This PNR corresponding to Payment Gateway index 14 
+5,SALE,,,9999911133,CHA123,,,2025-09-02T00:00:00.000,500,INR,,Unmatched ❌,No candidate rows available;No corresponding Payment Gateway index found
+6,SALE,,,9999911135,ANU123,,,2025-09-02T00:00:00.000,500,INR,,Unmatched ❌,Amount did not match;This PNR corresponding to Payment Gateway index 15 
+7,SALE,,,9999911136,ANU123,,,2025-09-02T00:00:00.000,500,INR,,Unmatched ❌,No candidate rows available;No corresponding Payment Gateway index found
+8,PV,5,,,,KKP239,HDFC,2025-09-05T00:00:00.000,-2400,INR,Y,Unmatched ❌ (Chargeback No Sale),Chargeback / negative PV entry not linked to any sale
+9,PV,6,,,,SUR234,HDFC,2025-10-04T00:00:00.000,2400,INR,N,Unmatched ❌ (Extra Payment),PV payment not linked to any sale
+10,PV,12,,,,JKLM12,HDFC,2025-09-05T00:00:00.000,480,INR,N,Unmatched ❌ (Extra Payment),PV payment not linked to any sale
+11,PV,13,,,,PTIJ12,HDFC,2025-09-05T00:00:00.000,360,INR,N,Unmatched ❌ (Extra Payment),PV payment not linked to any sale
